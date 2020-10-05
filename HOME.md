@@ -10,4 +10,4 @@
 
 5. Finally, you ready to go using virt-manager.
 
-(For Error starting domain you can check [this article](https://www.guyrutenberg.com/2019/04/25/virt-manager-error-starting-domain/).)
+(For error starting domain you can check [this article](https://www.guyrutenberg.com/2019/04/25/virt-manager-error-starting-domain/).)
