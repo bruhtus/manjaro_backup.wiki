@@ -9,3 +9,5 @@
 4. Add your username to libvirtd group by using `sudo usermod -G libvirt -a <username>`
 
 5. Finally, you ready to go using virt-manager.
+
+(For Error starting domain you can check (this article)[https://www.guyrutenberg.com/2019/04/25/virt-manager-error-starting-domain/].)
